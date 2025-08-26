@@ -1,0 +1,101 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  color: #000;
+}
+
+/* navbar start  */
+
+.navbar {
+  height: 70px;
+}
+.nav-link {
+  color: #000;
+  font-weight: 400;
+  font-size: 17px;
+  transition: 0.1s;
+  margin-right: 15px;
+}
+
+.nav-link:hover {
+  color: #fac031;
+}
+
+.nav-link::after {
+  content: "";
+  width: 0;
+  height: 2px;
+  display: block;
+  background-color: #fac031;
+  transition: 0.2s linear;
+}
+.nav-link:hover::after {
+  width: 100%;
+}
+
+
+.navbar i {
+  color: #fac031;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.navbar i:hover {
+  color:#fac031; /* أو أي لون يعجبك */
+  transform: scale(1.2);
+}
+
+.right-side h1 {
+  font-weight: 900;
+  padding-bottom: 20px;
+}
+.right-side h1 span {
+  font-size: 5rem;
+  color: #fac031;
+  font-family: mv boli;
+}
+
+.right-side p {
+  text-align: justify;
+  font-size: 0.9rem;
+  font-weight: 300;
+  line-height: 1.8;
+}
+.lef-side {
+  width: 700px;
+}
+
+.left-side img {
+  width: 500px;
+  filter: drop-shadow(10px 10px 10px #c2c0ba);
+}
+
+.my-btn {
+  background-color: #fac031;
+  width: fit-content;
+  margin-left: 20px;
+  padding: 12px;
+  color: #fff;
+  transition: 0.3s;
+}
+.my-btn {
+  color: #fff;
+}
+.my-btn i {
+  color: #fff;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+.my-btn i:hover {
+  transform: translateX(7px);
+}
+
+.about-left img {
+  width: 650px;
+  padding-right: 20px;
+}
+
+.navbar-collapse{
+  
+}
